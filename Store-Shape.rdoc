@@ -12,7 +12,7 @@ store = {
       optionalOrderedList: [],
     },
     // Notice singleSpot has more data that the allSpots slice. Review your API Docs for more information.
-    singleSpot: {
+    spotDetails: {
       spotData,
       SpotImages: [imagesData],
       Owner: {
@@ -35,7 +35,7 @@ store = {
       optionalOrderedList: [],
     },
     // When on the user's reviews, use the user slice.
-    user: {
+    userReviews: {
       [reviewId]: {
         reviewData,
         User: {
